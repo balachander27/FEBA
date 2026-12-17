@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/balachander27/FEBA/actions/workflows/ci.yml/badge.svg)](https://github.com/balachander27/FEBA/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/feba)](https://pypi.org/project/feba/)
-[![codecov](https://codecov.io/gh/balachander27/FEBA/graph/badge.svg)](https://codecov.io/gh/balachander27/FEBA)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 
