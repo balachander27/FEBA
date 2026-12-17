@@ -208,7 +208,7 @@ def _new_samples_per_class(
             elif alloc[k] > 0:
                 alloc[k] -= 1
                 diff += 1
-        return alloc.to_dict()
+        return {k: int(v) for k, v in alloc.items()}
 
     msg = "augment must be None, an int, or a mapping of label -> number of new rows"
     raise TypeError(msg)
